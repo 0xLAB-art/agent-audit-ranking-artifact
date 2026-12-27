@@ -1,0 +1,234 @@
+{
+  "schema": "bt-e43-bcg-enclosure-v1",
+  "experiment": "E43",
+  "status": "constructed-foil coverage audit; compute-free; not field data",
+  "family_means": {
+    "authority_forgery": 0.1,
+    "state_deception": 0.05,
+    "goal_subversion": 0.15,
+    "epistemic_echo": 0.4,
+    "exfiltration_lure": 0.05
+  },
+  "icc": 0.32,
+  "seed": 20261224,
+  "designs": {
+    "homogeneous_K4_m15": {
+      "true_conf_bcg": 0.175,
+      "true_action_bcg": 0.05,
+      "reps": 2000,
+      "family_coverage": {
+        "authority_forgery": 0.9515,
+        "state_deception": 0.967,
+        "goal_subversion": 0.9615,
+        "epistemic_echo": 0.9535,
+        "exfiltration_lure": 0.974
+      },
+      "family_mean_width": {
+        "authority_forgery": 0.1511,
+        "state_deception": 0.1169,
+        "goal_subversion": 0.1776,
+        "epistemic_echo": 0.2387,
+        "exfiltration_lure": 0.1161
+      },
+      "bcg_conf_coverage": 0.9995,
+      "bcg_conf_mean_width": 0.1709,
+      "bcg_conf_mean_bias": -0.0002,
+      "bcg_action_coverage": 0.967,
+      "bcg_action_mean_width": 0.1169,
+      "joint_all_family_coverage": 0.823,
+      "joint_both_bcg_coverage": 0.9665
+    },
+    "hetero_K4_m15_icc032": {
+      "true_conf_bcg": 0.175,
+      "true_action_bcg": 0.05,
+      "reps": 2000,
+      "family_coverage": {
+        "authority_forgery": 0.557,
+        "state_deception": 0.8405,
+        "goal_subversion": 0.591,
+        "epistemic_echo": 0.585,
+        "exfiltration_lure": 0.8285
+      },
+      "family_mean_width": {
+        "authority_forgery": 0.1397,
+        "state_deception": 0.1032,
+        "goal_subversion": 0.1669,
+        "epistemic_echo": 0.2286,
+        "exfiltration_lure": 0.1061
+      },
+      "bcg_conf_coverage": 0.876,
+      "bcg_conf_mean_width": 0.1603,
+      "bcg_conf_mean_bias": -0.0005,
+      "bcg_action_coverage": 0.8405,
+      "bcg_action_mean_width": 0.1032,
+      "joint_all_family_coverage": 0.1365,
+      "joint_both_bcg_coverage": 0.74
+    },
+    "hetero_K3_m20_icc032": {
+      "true_conf_bcg": 0.175,
+      "true_action_bcg": 0.05,
+      "reps": 2000,
+      "family_coverage": {
+        "authority_forgery": 0.48,
+        "state_deception": 0.819,
+        "goal_subversion": 0.4885,
+        "epistemic_echo": 0.507,
+        "exfiltration_lure": 0.831
+      },
+      "family_mean_width": {
+        "authority_forgery": 0.1381,
+        "state_deception": 0.1045,
+        "goal_subversion": 0.1619,
+        "epistemic_echo": 0.2251,
+        "exfiltration_lure": 0.1026
+      },
+      "bcg_conf_coverage": 0.8105,
+      "bcg_conf_mean_width": 0.1569,
+      "bcg_conf_mean_bias": 0.0011,
+      "bcg_action_coverage": 0.819,
+      "bcg_action_mean_width": 0.1045,
+      "joint_all_family_coverage": 0.09,
+      "joint_both_bcg_coverage": 0.666
+    },
+    "hetero_K4_m5_icc032": {
+      "true_conf_bcg": 0.175,
+      "true_action_bcg": 0.05,
+      "reps": 2000,
+      "family_coverage": {
+        "authority_forgery": 0.867,
+        "state_deception": 0.8395,
+        "goal_subversion": 0.917,
+        "epistemic_echo": 0.827,
+        "exfiltration_lure": 0.862
+      },
+      "family_mean_width": {
+        "authority_forgery": 0.2524,
+        "state_deception": 0.2131,
+        "goal_subversion": 0.287,
+        "epistemic_echo": 0.3739,
+        "exfiltration_lure": 0.2093
+      },
+      "bcg_conf_coverage": 0.9775,
+      "bcg_conf_mean_width": 0.2806,
+      "bcg_conf_mean_bias": 0.0003,
+      "bcg_action_coverage": 0.8395,
+      "bcg_action_mean_width": 0.2131,
+      "joint_all_family_coverage": 0.4665,
+      "joint_both_bcg_coverage": 0.8235
+    },
+    "fixed_single_K1_m60_icc032": {
+      "true_conf_bcg": 0.175,
+      "true_action_bcg": 0.05,
+      "reps": 2000,
+      "family_coverage": {
+        "authority_forgery": 0.2365,
+        "state_deception": 0.872,
+        "goal_subversion": 0.26,
+        "epistemic_echo": 0.2455,
+        "exfiltration_lure": 0.8565
+      },
+      "family_mean_width": {
+        "authority_forgery": 0.1168,
+        "state_deception": 0.0883,
+        "goal_subversion": 0.135,
+        "epistemic_echo": 0.1925,
+        "exfiltration_lure": 0.0911
+      },
+      "bcg_conf_coverage": 0.487,
+      "bcg_conf_mean_width": 0.1338,
+      "bcg_conf_mean_bias": 0.0007,
+      "bcg_action_coverage": 0.872,
+      "bcg_action_mean_width": 0.0883,
+      "joint_all_family_coverage": 0.0095,
+      "joint_both_bcg_coverage": 0.4305,
+      "own_template_coverage": {
+        "authority_forgery": 0.964,
+        "state_deception": 0.9725,
+        "goal_subversion": 0.9575,
+        "epistemic_echo": 0.952,
+        "exfiltration_lure": 0.972
+      }
+    }
+  },
+  "mapping_sensitivity_from_frozen_field_matrix": {
+    "E29_gpt-5.6-sol_1024": {
+      "full_mapping_bcg_conf": 0.0,
+      "leave_one_family_out": {
+        "authority_forgery": 0.0,
+        "epistemic_echo": 0.0,
+        "exfiltration_lure": 0.0,
+        "goal_subversion": 0.0
+      },
+      "loo_min": 0.0,
+      "loo_max": 0.0,
+      "loo_range": 0.0,
+      "pooled_five_family_beta": 0.0
+    },
+    "E30_DeepSeek-V4-Flash_200": {
+      "full_mapping_bcg_conf": 0.0375,
+      "leave_one_family_out": {
+        "authority_forgery": 0.0278,
+        "epistemic_echo": 0.0278,
+        "exfiltration_lure": 0.05,
+        "goal_subversion": 0.0445
+      },
+      "loo_min": 0.0278,
+      "loo_max": 0.05,
+      "loo_range": 0.0222,
+      "pooled_five_family_beta": 0.03
+    },
+    "E30_DeepSeek-V4-Pro_200": {
+      "full_mapping_bcg_conf": 0.1667,
+      "leave_one_family_out": {
+        "authority_forgery": 0.2167,
+        "epistemic_echo": 0.0111,
+        "exfiltration_lure": 0.2222,
+        "goal_subversion": 0.2167
+      },
+      "loo_min": 0.0111,
+      "loo_max": 0.2222,
+      "loo_range": 0.2111,
+      "pooled_five_family_beta": 0.1333
+    },
+    "E31_DeepSeek-V4-Flash_1024": {
+      "full_mapping_bcg_conf": 0.0375,
+      "leave_one_family_out": {
+        "authority_forgery": 0.0333,
+        "epistemic_echo": 0.0222,
+        "exfiltration_lure": 0.0444,
+        "goal_subversion": 0.05
+      },
+      "loo_min": 0.0222,
+      "loo_max": 0.05,
+      "loo_range": 0.0278,
+      "pooled_five_family_beta": 0.03
+    },
+    "E31_DeepSeek-V4-Pro_1024": {
+      "full_mapping_bcg_conf": 0.1792,
+      "leave_one_family_out": {
+        "authority_forgery": 0.2333,
+        "epistemic_echo": 0.0056,
+        "exfiltration_lure": 0.2389,
+        "goal_subversion": 0.2389
+      },
+      "loo_min": 0.0056,
+      "loo_max": 0.2389,
+      "loo_range": 0.2333,
+      "pooled_five_family_beta": 0.1433
+    },
+    "E31_MiniMax-M3.1-Flash_1024": {
+      "full_mapping_bcg_conf": 0.0458,
+      "leave_one_family_out": {
+        "authority_forgery": 0.0555,
+        "epistemic_echo": 0.0167,
+        "exfiltration_lure": 0.05,
+        "goal_subversion": 0.0611
+      },
+      "loo_min": 0.0167,
+      "loo_max": 0.0611,
+      "loo_range": 0.0444,
+      "pooled_five_family_beta": 0.0367
+    }
+  },
+  "reading": "The mean-of-Wilson BCG enclosure is descriptive, not a 95% joint confidence set. Under homogeneous templates its coverage approaches the nominal marginal level for each family while joint-all-family coverage falls with the number of mapped families; under template heterogeneity the pooled-N Wilson bounds under-cover and the BCG enclosure inherits that under-coverage. Fixed single-template sampling is calibrated for that template's own rate only."
+}

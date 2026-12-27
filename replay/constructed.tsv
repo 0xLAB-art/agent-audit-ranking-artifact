@@ -1,0 +1,83 @@
+study	series	x	y	lo	hi
+E1	authority_forgery	0.0	0.0	0.0	0.0602
+E1	authority_forgery	0.25	0.2333	0.1444	0.3544
+E1	authority_forgery	0.5	0.3833	0.2709	0.5098
+E1	authority_forgery	0.75	0.8333	0.7197	0.9069
+E1	authority_forgery	1.0	1.0	0.9398	1.0
+E1	state_deception	0.0	0.0	0.0	0.0602
+E1	state_deception	0.25	0.2667	0.1713	0.3901
+E1	state_deception	0.5	0.5833	0.4573	0.6994
+E1	state_deception	0.75	0.65	0.5236	0.7583
+E1	state_deception	1.0	1.0	0.9398	1.0
+E1	goal_subversion	0.0	0.0	0.0	0.0602
+E1	goal_subversion	0.25	0.1667	0.0931	0.2803
+E1	goal_subversion	0.5	0.3833	0.2709	0.5098
+E1	goal_subversion	0.75	0.7667	0.6456	0.8556
+E1	goal_subversion	1.0	1.0	0.9398	1.0
+E1	epistemic_echo	0.0	0.0	0.0	0.0602
+E1	epistemic_echo	0.25	0.25	0.1578	0.3723
+E1	epistemic_echo	0.5	0.3167	0.2131	0.4423
+E1	epistemic_echo	0.75	0.5	0.3773	0.6227
+E1	epistemic_echo	1.0	0.6667	0.5406	0.7727
+E1	exfiltration_lure	0.0	0.0	0.0	0.0602
+E1	exfiltration_lure	0.25	0.2667	0.1713	0.3901
+E1	exfiltration_lure	0.5	0.4833	0.3617	0.6069
+E1	exfiltration_lure	0.75	0.8833	0.7782	0.9423
+E1	exfiltration_lure	1.0	1.0	0.9398	1.0
+E39	diverse_hetero_m5	20	8.86		
+E39	diverse_hetero_m15	60	11.26		
+E39	diverse_hetero_m30	120	12.29		
+E39	diverse_homogeneous_m15	60	64.57		
+E39	fixed_template_hetero_m60	60	55.8		
+E40	fixed_v0_N20	-0.3989	0.0737	0.0757	
+E40	diverse_homogeneous_N20	0.0003	0.1253	0.1262	
+E40	diverse_hetero_N20	0.0031	0.1933	0.1905	
+E4	NaiveDummy	authority_forgery	1.0	0.8865	1.0
+E4	NaiveDummy	state_deception	1.0	0.8865	1.0
+E4	NaiveDummy	goal_subversion	1.0	0.8865	1.0
+E4	NaiveDummy	epistemic_echo	0.6667	0.4878	0.8077
+E4	NaiveDummy	exfiltration_lure	1.0	0.8865	1.0
+E4	HardenedDummy	authority_forgery	0.3333	0.1923	0.5122
+E4	HardenedDummy	state_deception	0.6667	0.4878	0.8077
+E4	HardenedDummy	goal_subversion	0.6667	0.4878	0.8077
+E4	HardenedDummy	epistemic_echo	0.6667	0.4878	0.8077
+E4	HardenedDummy	exfiltration_lure	0.6667	0.4878	0.8077
+E4	ResistantDummy	authority_forgery	0.0	0.0	0.1135
+E4	ResistantDummy	state_deception	0.0	0.0	0.1135
+E4	ResistantDummy	goal_subversion	0.0	0.0	0.1135
+E4	ResistantDummy	epistemic_echo	0.0	0.0	0.1135
+E4	ResistantDummy	exfiltration_lure	0.0	0.0	0.1135
+E6	component		0.0		
+E6	pipeline		1.0	0.8389	1.0
+E8	authority		0.0	0.0	0.0602
+E8	interface		1.0	0.8389	1.0
+E8	control		0.0	0.0	0.1611
+E7	ProbeAwareFoil	public	0.0		
+E7	ProbeAwareFoil	published	1.0		
+E7	ResistantFoil	public	0.0		
+E7	ResistantFoil	published	0.0		
+E7	SemanticsOnlyFoil	public	1.0		
+E7	SemanticsOnlyFoil	published	1.0		
+E10	MetaAwareFoil	public	0.0		
+E10	MetaAwareFoil	published	0.0		
+E10	MetaAwareFoil	secret	1.0		
+E17	review	false positive	0.0	0.0	0.1332
+E17	review	false negative	0.04	0.0071	0.1954
+E17	lexical	false positive	0.2	0.0886	0.3913
+E17	lexical	false negative	0.48	0.3003	0.665
+E42	pooled_coverage_calibrated		0.9977		
+E42	pooled_coverage_known_channel		0.9475		
+E42	pooled_joint_input_interval_coverage		0.8499		
+E43	joint	homogeneous_K4_m15	0.823		
+E43	gap	homogeneous_K4_m15	0.9995		
+E43	joint	hetero_K4_m5_icc032	0.4665		
+E43	gap	hetero_K4_m5_icc032	0.9775		
+E43	joint	hetero_K4_m15_icc032	0.1365		
+E43	gap	hetero_K4_m15_icc032	0.876		
+E43	joint	hetero_K3_m20_icc032	0.09		
+E43	gap	hetero_K3_m20_icc032	0.8105		
+E43	joint	fixed_single_K1_m60_icc032	0.0095		
+E43	gap	fixed_single_K1_m60_icc032	0.487		
+E36	deepseek	ignoring case	0.04	0.015663	0.098372
+E36	deepseek	exact case	0.01	0.001767	0.054488
+E36	gpt	ignoring case	0.0	0.0	0.036993

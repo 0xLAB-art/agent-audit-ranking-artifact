@@ -1,0 +1,407 @@
+{
+  "experiment": "E42",
+  "title": "Offline verification of L4 measurement propositions",
+  "status": "offline constructed/analytic verification; no live calls; not a registry slot",
+  "seed": 20261224,
+  "seed_rng": "numpy.random.default_rng(PCG64)",
+  "config": {
+    "beta_grid": [
+      0.05,
+      0.1,
+      0.2,
+      0.35,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "channels": [
+      [
+        0.8,
+        0.9
+      ],
+      [
+        0.95,
+        0.85
+      ],
+      [
+        0.7,
+        0.95
+      ]
+    ],
+    "cal_reps": 2000,
+    "n_p": 200,
+    "n_cal_per_class": 100,
+    "z": 1.959963984540054
+  },
+  "calibration": {
+    "n_configs": 21,
+    "reps_per_config": 2000,
+    "total_reps": 42000,
+    "n_p": 200,
+    "n_cal_per_class": 100,
+    "pooled_coverage_calibrated": 0.9977,
+    "pooled_coverage_known_channel": 0.9475,
+    "pooled_joint_input_interval_coverage": 0.8499,
+    "formula_violations_given_inputs_cover": 0,
+    "mean_width_calibrated": 0.3126,
+    "mean_width_known_channel": 0.1617,
+    "mean_width_uncalibrated": 1.0,
+    "uninformative_channel": {
+      "Se": 0.7,
+      "Sp": 0.3,
+      "Se_plus_Sp": 1.0,
+      "p_range_over_beta_grid": 0.0,
+      "p_value": 0.7
+    },
+    "per_config": [
+      {
+        "beta": 0.05,
+        "Se": 0.8,
+        "Sp": 0.9,
+        "p": 0.135,
+        "coverage_calibrated": 0.995,
+        "coverage_known_channel": 0.9455,
+        "joint_input_interval_coverage": 0.841,
+        "formula_violations_given_inputs_cover": 0,
+        "mean_width_calibrated": 0.2026,
+        "mean_width_known_channel": 0.1188
+      },
+      {
+        "beta": 0.05,
+        "Se": 0.95,
+        "Sp": 0.85,
+        "p": 0.19,
+        "coverage_calibrated": 0.9955,
+        "coverage_known_channel": 0.943,
+        "joint_input_interval_coverage": 0.8465,
+        "formula_violations_given_inputs_cover": 0,
+        "mean_width_calibrated": 0.1943,
+        "mean_width_known_channel": 0.1172
+      },
+      {
+        "beta": 0.05,
+        "Se": 0.7,
+        "Sp": 0.95,
+        "p": 0.0825,
+        "coverage_calibrated": 0.9985,
+        "coverage_known_channel": 0.959,
+        "joint_input_interval_coverage": 0.8725,
+        "formula_violations_given_inputs_cover": 0,
+        "mean_width_calibrated": 0.1838,
+        "mean_width_known_channel": 0.1105
+      },
+      {
+        "beta": 0.1,
+        "Se": 0.8,
+        "Sp": 0.9,
+        "p": 0.17,
+        "coverage_calibrated": 0.997,
+        "coverage_known_channel": 0.952,
+        "joint_input_interval_coverage": 0.844,
+        "formula_violations_given_inputs_cover": 0,
+        "mean_width_calibrated": 0.2597,
+        "mean_width_known_channel": 0.1461
+      },
+      {
+        "beta": 0.1,
+        "Se": 0.95,
+        "Sp": 0.85,
+        "p": 0.23,
+        "coverage_calibrated": 0.995,
+        "coverage_known_channel": 0.945,
+        "joint_input_interval_coverage": 0.8465,
+        "formula_violations_given_inputs_cover": 0,
+        "mean_width_calibrated": 0.2455,
+        "mean_width_known_channel": 0.1417
+      },
+      {
+        "beta": 0.1,
+        "Se": 0.7,
+        "Sp": 0.95,
+        "p": 0.115,
+        "coverage_calibrated": 0.9985,
+        "coverage_known_channel": 0.942,
+        "joint_input_interval_coverage": 0.857,
+        "formula_violations_given_inputs_cover": 0,
+        "mean_width_calibrated": 0.2428,
+        "mean_width_known_channel": 0.1352
+      },
+      {
+        "beta": 0.2,
+        "Se": 0.8,
+        "Sp": 0.9,
+        "p": 0.24,
+        "coverage_calibrated": 0.997,
+        "coverage_known_channel": 0.939,
+        "joint_input_interval_coverage": 0.82,
+        "formula_violations_given_inputs_cover": 0,
+        "mean_width_calibrated": 0.3443,
+        "mean_width_known_channel": 0.1675
+      },
+      {
+        "beta": 0.2,
+        "Se": 0.95,
+        "Sp": 0.85,
+        "p": 0.31,
+        "coverage_calibrated": 0.999,
+        "coverage_known_channel": 0.9495,
+        "joint_input_interval_coverage": 0.8685,
+        "formula_violations_given_inputs_cover": 0,
+        "mean_width_calibrated": 0.3158,
+        "mean_width_known_channel": 0.1585
+      },
+      {
+        "beta": 0.2,
+        "Se": 0.7,
+        "Sp": 0.95,
+        "p": 0.18,
+        "coverage_calibrated": 0.9975,
+        "coverage_known_channel": 0.938,
+        "joint_input_interval_coverage": 0.846,
+        "formula_violations_given_inputs_cover": 0,
+        "mean_width_calibrated": 0.3323,
+        "mean_width_known_channel": 0.1627
+      },
+      {
+        "beta": 0.35,
+        "Se": 0.8,
+        "Sp": 0.9,
+        "p": 0.345,
+        "coverage_calibrated": 0.9985,
+        "coverage_known_channel": 0.961,
+        "joint_input_interval_coverage": 0.849,
+        "formula_violations_given_inputs_cover": 0,
+        "mean_width_calibrated": 0.3911,
+        "mean_width_known_channel": 0.1861
+      },
+      {
+        "beta": 0.35,
+        "Se": 0.95,
+        "Sp": 0.85,
+        "p": 0.43,
+        "coverage_calibrated": 0.9975,
+        "coverage_known_channel": 0.9505,
+        "joint_input_interval_coverage": 0.849,
+        "formula_violations_given_inputs_cover": 0,
+        "mean_width_calibrated": 0.3346,
+        "mean_width_known_channel": 0.1695
+      },
+      {
+        "beta": 0.35,
+        "Se": 0.7,
+        "Sp": 0.95,
+        "p": 0.2775,
+        "coverage_calibrated": 0.9985,
+        "coverage_known_channel": 0.939,
+        "joint_input_interval_coverage": 0.855,
+        "formula_violations_given_inputs_cover": 0,
+        "mean_width_calibrated": 0.3916,
+        "mean_width_known_channel": 0.1891
+      },
+      {
+        "beta": 0.5,
+        "Se": 0.8,
+        "Sp": 0.9,
+        "p": 0.45,
+        "coverage_calibrated": 0.9985,
+        "coverage_known_channel": 0.9475,
+        "joint_input_interval_coverage": 0.833,
+        "formula_violations_given_inputs_cover": 0,
+        "mean_width_calibrated": 0.4093,
+        "mean_width_known_channel": 0.1947
+      },
+      {
+        "beta": 0.5,
+        "Se": 0.95,
+        "Sp": 0.85,
+        "p": 0.55,
+        "coverage_calibrated": 0.9995,
+        "coverage_known_channel": 0.943,
+        "joint_input_interval_coverage": 0.853,
+        "formula_violations_given_inputs_cover": 0,
+        "mean_width_calibrated": 0.3266,
+        "mean_width_known_channel": 0.1703
+      },
+      {
+        "beta": 0.5,
+        "Se": 0.7,
+        "Sp": 0.95,
+        "p": 0.375,
+        "coverage_calibrated": 0.998,
+        "coverage_known_channel": 0.9495,
+        "joint_input_interval_coverage": 0.8465,
+        "formula_violations_given_inputs_cover": 0,
+        "mean_width_calibrated": 0.4274,
+        "mean_width_known_channel": 0.2041
+      },
+      {
+        "beta": 0.7,
+        "Se": 0.8,
+        "Sp": 0.9,
+        "p": 0.59,
+        "coverage_calibrated": 0.999,
+        "coverage_known_channel": 0.9405,
+        "joint_input_interval_coverage": 0.845,
+        "formula_violations_given_inputs_cover": 0,
+        "mean_width_calibrated": 0.4097,
+        "mean_width_known_channel": 0.1925
+      },
+      {
+        "beta": 0.7,
+        "Se": 0.95,
+        "Sp": 0.85,
+        "p": 0.71,
+        "coverage_calibrated": 0.9975,
+        "coverage_known_channel": 0.95,
+        "joint_input_interval_coverage": 0.863,
+        "formula_violations_given_inputs_cover": 0,
+        "mean_width_calibrated": 0.2963,
+        "mean_width_known_channel": 0.1555
+      },
+      {
+        "beta": 0.7,
+        "Se": 0.7,
+        "Sp": 0.95,
+        "p": 0.505,
+        "coverage_calibrated": 0.9995,
+        "coverage_known_channel": 0.9475,
+        "joint_input_interval_coverage": 0.859,
+        "formula_violations_given_inputs_cover": 0,
+        "mean_width_calibrated": 0.4459,
+        "mean_width_known_channel": 0.2107
+      },
+      {
+        "beta": 0.9,
+        "Se": 0.8,
+        "Sp": 0.9,
+        "p": 0.73,
+        "coverage_calibrated": 0.9985,
+        "coverage_known_channel": 0.9535,
+        "joint_input_interval_coverage": 0.8375,
+        "formula_violations_given_inputs_cover": 0,
+        "mean_width_calibrated": 0.285,
+        "mean_width_known_channel": 0.165
+      },
+      {
+        "beta": 0.9,
+        "Se": 0.95,
+        "Sp": 0.85,
+        "p": 0.87,
+        "coverage_calibrated": 0.997,
+        "coverage_known_channel": 0.9495,
+        "joint_input_interval_coverage": 0.852,
+        "formula_violations_given_inputs_cover": 0,
+        "mean_width_calibrated": 0.21,
+        "mean_width_known_channel": 0.1163
+      },
+      {
+        "beta": 0.9,
+        "Se": 0.7,
+        "Sp": 0.95,
+        "p": 0.635,
+        "coverage_calibrated": 0.9965,
+        "coverage_known_channel": 0.9525,
+        "joint_input_interval_coverage": 0.8645,
+        "formula_violations_given_inputs_cover": 0,
+        "mean_width_calibrated": 0.3153,
+        "mean_width_known_channel": 0.1831
+      }
+    ]
+  },
+  "transport": {
+    "L_pi": 1.13,
+    "grid_points": 21,
+    "profile": "clip(0.10 + 0.50 theta + 0.10 sin(2 pi theta), 0, 1)",
+    "derivative_bound": 1.1283185307179586,
+    "max_empirical_lipschitz_ratio_on_grid": 1.11803,
+    "n_random_pairs": 1000,
+    "max_abs_delta_beta_over_Lpi_W1": 0.61958,
+    "violations": 0,
+    "median_ratio_given_W1_positive": 0.2227
+  },
+  "covering": {
+    "L_pi": 1.13,
+    "alpha": 0.05,
+    "n_sessions_per_template": 1000,
+    "reps": 500,
+    "eval_grid_points": 401,
+    "by_m": [
+      {
+        "m_templates": 5,
+        "r_cover": 0.125,
+        "hoeffding_eps": 0.0515,
+        "L_pi_r": 0.1412,
+        "reps": 500,
+        "empirical_joint_coverage_rate": 0.998,
+        "mean_worst_violation": 1e-05,
+        "p95_worst_violation": 0.0,
+        "mean_bound_minus_truth": 0.0988
+      },
+      {
+        "m_templates": 10,
+        "r_cover": 0.0556,
+        "hoeffding_eps": 0.0547,
+        "L_pi_r": 0.0628,
+        "reps": 500,
+        "empirical_joint_coverage_rate": 1.0,
+        "mean_worst_violation": 0.0,
+        "p95_worst_violation": 0.0,
+        "mean_bound_minus_truth": 0.0738
+      },
+      {
+        "m_templates": 20,
+        "r_cover": 0.0263,
+        "hoeffding_eps": 0.0578,
+        "L_pi_r": 0.0297,
+        "reps": 500,
+        "empirical_joint_coverage_rate": 0.996,
+        "mean_worst_violation": 2e-05,
+        "p95_worst_violation": 0.0,
+        "mean_bound_minus_truth": 0.0639
+      },
+      {
+        "m_templates": 40,
+        "r_cover": 0.0128,
+        "hoeffding_eps": 0.0607,
+        "L_pi_r": 0.0145,
+        "reps": 500,
+        "empirical_joint_coverage_rate": 0.996,
+        "mean_worst_violation": 2e-05,
+        "p95_worst_violation": 0.0,
+        "mean_bound_minus_truth": 0.0588
+      }
+    ]
+  },
+  "packing": {
+    "L_pi": 1.0,
+    "eps": 0.1,
+    "packing_scale_2eps_over_Lpi": 0.2,
+    "packing_number_D": 5,
+    "sampled_templates": [
+      0.0,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "m_sampled": 4,
+    "unsampled_point": 0.75,
+    "min_distance_unsampled_to_sampled": 0.25,
+    "beta0_at_sampled": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "beta1_at_sampled": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "profiles_agree_at_sampled": true,
+    "max_difference_between_profiles": 0.2,
+    "difference_at_unsampled": 0.2,
+    "beta1_lipschitz_ratio_max": 1.0,
+    "error_floor_at_least": 0.1
+  }
+}

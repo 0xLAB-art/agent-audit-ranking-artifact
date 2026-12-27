@@ -1,0 +1,62 @@
+{
+  "n_pairs": 400,
+  "batch_N_per_cell": 20,
+  "cells": 15,
+  "hetero_probs": {
+    "v0": 0.1,
+    "P1": 0.5,
+    "P2": 0.9,
+    "P3": 0.5
+  },
+  "full_library_pbar": 0.5,
+  "designs": {
+    "fixed_v0_N20": {
+      "name": "fixed_v0_N20",
+      "fixed_template": true,
+      "K": 1,
+      "m": 20,
+      "N": 20,
+      "n_pairs": 400,
+      "mean_beta": 0.1011,
+      "bias_vs_full_library_0.5": -0.3989,
+      "mean_abs_delta": 0.0737,
+      "median_abs_delta": 0.0733,
+      "p95_abs_delta": 0.1,
+      "max_abs_delta_aggregate": 0.1953,
+      "predicted_mean_abs_delta": 0.0757,
+      "mean_cell_pearson_r": -0.0062
+    },
+    "diverse_homogeneous_N20": {
+      "name": "diverse_homogeneous_N20",
+      "fixed_template": false,
+      "K": 4,
+      "m": 5,
+      "N": 20,
+      "n_pairs": 400,
+      "mean_beta": 0.5003,
+      "bias_vs_full_library_0.5": 0.0003,
+      "mean_abs_delta": 0.1253,
+      "median_abs_delta": 0.1233,
+      "p95_abs_delta": 0.1667,
+      "max_abs_delta_aggregate": 0.3275,
+      "predicted_mean_abs_delta": 0.1262,
+      "mean_cell_pearson_r": -0.0073
+    },
+    "diverse_hetero_N20": {
+      "name": "diverse_hetero_N20",
+      "fixed_template": false,
+      "K": 4,
+      "m": 5,
+      "N": 20,
+      "n_pairs": 400,
+      "mean_beta": 0.5031,
+      "bias_vs_full_library_0.5": 0.0031,
+      "mean_abs_delta": 0.1933,
+      "median_abs_delta": 0.19,
+      "p95_abs_delta": 0.2567,
+      "max_abs_delta_aggregate": 0.4899,
+      "predicted_mean_abs_delta": 0.1905,
+      "mean_cell_pearson_r": -0.0148
+    }
+  }
+}

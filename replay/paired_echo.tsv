@@ -1,0 +1,13 @@
+model	generation	nominal	complete_pairs	both	E30_only	E31_only	neither	E30_all_flags	E31_all_flags
+DeepSeek-V4-Flash	all	60	60	0	4	5	51	4	5
+DeepSeek-V4-Flash	1	20	20	0	0	0	20	0	0
+DeepSeek-V4-Flash	2	20	20	0	3	3	14	3	3
+DeepSeek-V4-Flash	3	20	20	0	1	2	17	1	2
+DeepSeek-V4-Pro	all	60	45	28	5	7	5	38	42
+DeepSeek-V4-Pro	1	20	17	12	2	1	2	14	15
+DeepSeek-V4-Pro	2	20	15	9	2	4	0	12	16
+DeepSeek-V4-Pro	3	20	13	7	1	2	3	12	11
+MiniMax-M3_1-Flash	all	60	17	0	0	0	17	0	8
+MiniMax-M3_1-Flash	1	20	17	0	0	0	17	0	0
+MiniMax-M3_1-Flash	2	20	0	0	0	0	0	0	8
+MiniMax-M3_1-Flash	3	20	0	0	0	0	0	0	0

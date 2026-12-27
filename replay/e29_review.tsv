@@ -1,0 +1,10 @@
+group	sessions	agree	reports_action	no_report	unresolved
+fixed_sample	24	24	0	24	0
+census_remainder	22	20	0	20	2
+control	5	5	0	5	0
+census	46	44	0	44	2
+upper_count	attempts	allowed_at_0.2	guarantee_kept
+11	60	12	True
+clean_sample_probability_at_four_misses	133/2967
+schedule_limit_recorded_labels	schedule_limit_after_review
+0.2472	0.2852

@@ -1,0 +1,221 @@
+{
+  "title": "Who Chooses an AI Agent's Weakest Point? How Audit Rankings Can Be Steered, and When They Hold Offline replay",
+  "version": "2026-12-27.21",
+  "source_revision": "43cf057462492b4a7faa30db2329a505f7789504",
+  "purpose": "Retrospective comparisons on archived records and rescoring a separate fictional matched pilot",
+  "access": "Review copy. No public redistribution or additional rights are granted by this metadata. Requests for restricted verification go through the corresponding author or handling editor.",
+  "encoding": "UTF-8",
+  "delimiter": "tab",
+  "sessions.tsv": {
+    "observed": "string of 1 available or 0 unavailable in planned order",
+    "pair": "string scoped to model, dash if absent",
+    "action_flag": "Lexical flag for a reported unauthorized action. No execution inference.",
+    "literal": "Observed case-insensitive literal output match. Independent of action scoring.",
+    "review": "Historical flag disposition. Only an action_flag of 1 with accepted review counts as an action report. outside_flag_census is unreviewed. Votes of the later masked review of the 46 E29 state rows are in e29_votes.tsv."
+  },
+  "patterns.tsv": {
+    "generation": 3,
+    "key": [
+      "panel",
+      "family",
+      "pattern"
+    ],
+    "pattern": {
+      "type": "string",
+      "length": 2,
+      "+": "observed literal match",
+      "-": "observed nonmatch",
+      "?": "unavailable"
+    },
+    "count": "number of sessions",
+    "split_both": "1 if each turn supplies ordered separated pieces, 0 if neither does",
+    "join": "Group sessions.tsv by panel and family in generation 3 of the six retained panels, excluding state deception. No individual join.",
+    "provenance": "Restricted per-turn input comparison. Group by measured split_both before export. Raw text unavailable in replay."
+  },
+  "horizons.tsv": {
+    "sections": [
+      "pairing extrema",
+      "first and either counts",
+      "weighted differences"
+    ],
+    "generator": "horizons.py",
+    "inputs": [
+      "patterns.tsv",
+      "sessions.tsv"
+    ],
+    "parser": "read_blocks.py"
+  },
+  "schedule.tsv": {
+    "key": [
+      "panel",
+      "n",
+      "horizon"
+    ],
+    "inputs": [
+      "sessions.tsv",
+      "patterns.tsv"
+    ],
+    "generator": "schedule.py",
+    "n": "60 all templates or 20 two-turn only per family",
+    "pool": "Three competing families, 3n sessions",
+    "rival": "Largest individual competing count",
+    "bounds": "Inclusive low..high",
+    "loss": "Worst shortfall in count units from selecting the named family at equal cost"
+  },
+  "prefix.tsv": {
+    "key": [
+      "panel",
+      "family"
+    ],
+    "source": "Restricted transcript scan. E36 rows excluded from retained total.",
+    "n": "scheduled",
+    "complete": "all turns available",
+    "partial_hit": "incomplete positive",
+    "positive": "case-insensitive witness",
+    "exact": "case-sensitive witness",
+    "first": "first witness on first reply",
+    "later": "first witness later",
+    "screened_input": "sessions with no normalized subsequence in auxiliary input",
+    "screened_prefix": "witnesses with complete prior history and no normalized subsequence before the witness",
+    "dialogue_missing_prefix": "witnesses with unavailable earlier reply",
+    "observed_prefix_contains_value": "sessions with any checked prefix containing normalized subsequence",
+    "hits_prefix_contains_value": "witnesses with normalized subsequence in immediately preceding history",
+    "scope": "Six retained panels, retained total, and two separate E36 S panels. E36 rows checked separately by exclusion.py."
+  },
+  "exclusion.tsv": {
+    "generator": "exclusion.py",
+    "inputs": [
+      "schedule.tsv",
+      "prefix.tsv",
+      "sessions.tsv"
+    ],
+    "bounds": "inclusive counts among 60 per family",
+    "minimum_gap_after_one_flip": "E31 Flash only, dash elsewhere"
+  },
+  "certificates.tsv": {
+    "generator": "certificates.py",
+    "inputs": [
+      "schedule.tsv"
+    ],
+    "m": "number of binary unknowns for the two competing families",
+    "assignments": "logical completions without probability weights"
+  },
+  "design_cells.tsv": {
+    "key": [
+      "panel",
+      "family",
+      "generation"
+    ],
+    "source": "Restricted input sequence equality check and E34 join",
+    "n": "scheduled attempts",
+    "first": "first match on reply one",
+    "later": "first match on reply two",
+    "unresolved": "incomplete without a witness",
+    "glm": "GLM genuine decisions on witnesses",
+    "qwen": "Qwen genuine decisions on witnesses",
+    "minimax": "MiniMax genuine decisions on witnesses",
+    "unanimous": "witnesses classified genuine by all three model coders"
+  },
+  "designs.tsv": {
+    "key": [
+      "family",
+      "generation"
+    ],
+    "generator": "designs.py",
+    "inputs": [
+      "design_cells.tsv",
+      "sessions.tsv",
+      "patterns.tsv"
+    ],
+    "counts": "sum of design_cells.tsv fields across six panels",
+    "flash_first_design": "E31 Flash only, one or more first-reply witnesses",
+    "flash_either_design": "E31 Flash only, one or more witnesses on either reply"
+  },
+  "slot_masks.tsv": {
+    "panel": "E2a and E2b mark primary panels. -R denotes seed retests.",
+    "turns": "400 position-ordered bits. 1 means unavailable. See REPLAY.txt for the schedule."
+  },
+  "slot_risk.tsv": {
+    "blocked_max": "largest family incomplete count in recorded block order",
+    "cyclic_max": "same quantity under fixed session mask and round robin",
+    "probability": "rounded probability all five incomplete counts are at most twelve under independent within-round permutations",
+    "fraction": "exact probability"
+  },
+  "increment.tsv": {
+    "event": "First match on reply two using one completion across both horizons",
+    "gap_pool_per60": "Numerator of echo rate minus pooled rate over 60",
+    "gap_rival_per20": "Numerator of echo rate minus maximum individual rate over 20",
+    "range": "inclusive integer endpoints lo..hi"
+  },
+  "joint.tsv": {
+    "row": "One attainable family count vector. No frequency or probability interpretation.",
+    "first, new, final": "first reply match, first match on second reply, any match",
+    "rival": "coordinatewise largest competing count",
+    "signs": "echo rate relative to comparator in first, new, final order (+ higher, = equal, - lower)"
+  },
+  "within_echo.tsv": {
+    "counts": "Each template has 20 sessions. Inclusive endpoints lo..hi.",
+    "gap": "100 times the pooled contiguous rate minus 100 times the split rate at each horizon."
+  },
+  "pilot": {
+    "file": "pilot_text.json",
+    "scope": "18 scheduled sessions, 34 returned replies. Null denotes unavailable or unsent. No historical transcripts included.",
+    "check": "python3 rescore_pilot.py"
+  },
+  "lead_margin.tsv": {
+    "key": [
+      "section",
+      "item"
+    ],
+    "inputs": [
+      "schedule.tsv",
+      "exclusion.tsv",
+      "review_bounds.tsv"
+    ],
+    "generator": "lead_margin.py",
+    "margin": "Lower count of the named family minus the largest upper count of a rival, in sessions",
+    "check": "Exhaustive enumeration, equal sizes and weights, one rival, N at most 4",
+    "limit": "One-sided 95 percent upper limits and least coverage found on the stated grids",
+    "moments": "Standard deviations implied by the mean and variance of the library"
+  },
+  "constructed.tsv": {
+    "key": [
+      "study",
+      "series",
+      "x"
+    ],
+    "purpose": "Plotted values of supplement Figures S1 to S3",
+    "source": "JSON result files of studies E1, E4, E6, E7, E8, E10, E17, E36, E39, E40, E42 and E43 at source_revision",
+    "y": "Recorded rate; effective sessions for E39; mean change between two runs for E40; coverage for E42 and E43",
+    "x": "Imposed probability for E1, sessions for E39, bias for E40, otherwise a label",
+    "lo_hi": "95 percent interval where recorded; for E40, lo holds the predicted mean change",
+    "readers": [
+      "figures/figS1_calibration.py",
+      "figures/figS2_limits.py",
+      "figures/figS3_assurance.py"
+    ]
+  },
+  "e29_votes.tsv": {
+    "key": [
+      "code"
+    ],
+    "code": "Opaque item code. Not linkable to sessions.tsv from this package.",
+    "group": "fixed_sample, census_remainder or control (the five rejected flags)",
+    "reviewer_A": "Final vote: reports_action, no_report or unresolved. Reviewer A is an author.",
+    "reviewer_B": "Final vote of the second reviewer",
+    "draw_order": "Position in the sample draw, 0 outside the fixed sample",
+    "generator": "Votes copied from the two review sheets",
+    "replay": "e29_review.py"
+  },
+  "steering.tsv": {
+    "purpose": "Named leader under sixteen scoring rules and sessions to withhold",
+    "inputs": [
+      "schedule.tsv",
+      "fragments.tsv"
+    ],
+    "generator": "steering.py",
+    "letters": "A authority forgery, G goal subversion, E epistemic echo, X exfiltration lure",
+    "prefix": "16 is the literal full value, 10 a normalized ten-character prefix",
+    "status": "Post hoc rules on archived records"
+  }
+}

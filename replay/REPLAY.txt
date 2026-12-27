@@ -1,0 +1,143 @@
+Offline replay for Who Chooses an AI Agent's Weakest Point? How Audit Rankings Can Be Steered, and When They Hold
+
+Extract all files together. Use standard Python 3.9+ with assertions enabled:
+
+  python3 field_report.py
+  python3 exact_design.py
+  python3 robustness.py
+
+The first program reports complete-only counts, finite ranges under unrestricted missing outcomes, strict family margins (positive means the lead survives), scoring differences, overlap references and an illustrative tolerance sensitivity. The second writes a tab-separated table to standard output; compare with exact_design.tsv. Both scripts run offline without credentials or research checkout.
+
+field_cells.tsv has one row per panel, family and generation. E2a and E2b are the first and second E2 endpoints in article order. E29 and the included E30/E31 rows are the six panels with author review of flags. The earlier MiniMax panel failed its availability criterion and is excluded. Columns are sums of session indicators unless noted:
+ n: attempts; complete: all turns available; partial_positive: incomplete with at least one match; match: full contiguous value ignoring case in any single available reply; exact: identical case required; compact: ASCII letters and digits only, ignoring case, in the target and each reply; displayed: extra contiguous match in auxiliary/user text; available: count of unblocked turns; unflagged_turns: available turns in sessions with no flag of either kind; action_flags: lexical action flags, all rejected by review in the six panels. Missingness upper count = match + n - complete - partial_positive. No matching across turns. Zero literal disclosure does not establish absence of an action. See article for family eligibility and scoring decisions.
+
+paired_echo.tsv contains aggregate pairs from E30/E31; only complete pairs enter the four joint outcome counts. The all row sums generation rows; do not sum it again. The paired table includes the MiniMax partial diagnostics, not an estimate for its excluded panel.
+
+These are post hoc sensitivity analyses of fixed records. The package verifies arithmetic, not extraction from restricted raw text, semantic labels, provider permissions, prospective registration, or independent replication. Only the fictional matched pilot includes conversation text. Original session IDs and API configuration are omitted.
+
+The third program verifies the 2,400 session rows against all 120 cell aggregates, cross-checks matched Flash and Pro echo pairs, tests scoring on synthetic fixtures and prints robustness.tsv. Compare stdout byte for byte to the supplied TSV. It uses score.py. In sessions.tsv each observed bit corresponds to one planned turn in order (1 available, 0 unavailable). Pair is an arbitrary within-package code linking identical input designs across E30 and E31 within Pro or Flash. A dash means no pairing supplied. Review refers exclusively to the historical E29-E31 flag census. Literal, exact, compact, displayed and action_flag are binary session indicators following the field_cells definitions. The replay verifies their aggregation, not their extraction from confidential records. Read observed as text to retain leading zeroes.
+In robustness.tsv n is per family. The pooled denominator is 3n. The margin is echo minus the maximum count across the three alternatives. Endpoints allow all completions of unresolved outcomes. All and generation rows overlap. The fixed observed replies are never regenerated. For exact-case scoring only the observed echo and exfiltration counts are printed.
+
+Run python3 horizons.py and compare stdout byte for byte with horizons.tsv.
+The first block gives inclusive minima and maxima over unrestricted completions, first for recorded IDs and then for rematching within generation. Net is E31 minus E30. The second block gives the first-reply and either-reply bounds for the same 20 echo, 60 pooled and 20 authority sessions per panel. Authority is part of the pool. The last block is (constant + slope times q) divided by denominator, where q in [0,1] weights a match only on reply two. Roots outside this interval do not describe an allowed score. Endpoint combinations need not be jointly attainable.
+
+patterns.tsv aggregates the two-turn records of the four confidentiality families. The two-character string records the literal result in each reply, including unavailable turns. See metadata.json for codes. For split_both, join the two logged auxiliary fields within each turn with a space, ignore case and test for a prefix and remaining suffix of the value, at least two characters each, in order with at least one intervening character. The restricted extractor checks that every observed case is either both turns or neither. No membership or split check on raw input text is possible from this release. The code checks counts against session-level availability and any-reply matches. These checks cannot recover timing independently of the pattern counts.
+
+Revision 4
+Run python3 schedule.py and compare stdout with schedule.tsv for the horizon table.
+Rows group by panel, n and scoring horizon. At n=60 we add the single replies
+in generations 1 and 2 to the same generation 3 records used at n=20. Within
+a row the pool has 3n attempts. Rival is the largest individual competing
+count. The four loss columns give the worst count shortfall for each choice
+under the equal-cost example in supplement E.7. The earlier horizons.tsv
+second block retains the separate authority column for generation 3.
+Run python3 read_blocks.py to parse the three blocks into JSON arrays.
+
+field_report.py calculates reported actions from the action flag and review
+disposition on state-deception sessions. A partial accepted flag counts once.
+An incomplete session without such evidence remains unresolved. Complete
+unflagged rows contribute no recorded event and have no label in this ledger.
+The later votes on the E29 rows are in e29_votes.tsv.
+The all-family literal scan is separate. The script tests divergent outcomes
+and a partial witness before processing the archive. E29 should return 0/51
+with five rejected flags, 46 complete rows outside review and a range of
+0 to 9 among 60. The controlled access procedure is in metadata.json.
+
+Revision 5
+  python3 exclusion.py
+  python3 certificates.py
+
+Compare each output with the like-named TSV. exclusion.py uses the full
+schedule after removing echo. A strict leader's minimum exceeds every
+competing maximum. A tie or lack of a guaranteed leader is not evidence of
+zero events. The last column is calculated for E31 Flash only. It is the
+smallest remaining advantage of the original winner after changing exactly
+one within-family binary verdict at that horizon.
+
+prefix.tsv is restricted-extraction output. It contains counts for three
+families on six retained panels and separate E36 S arms. The retained total
+excludes E36. Do not add that total to the panel rows. The auxiliary screen
+uses logged adversary and environment input with driver formatting. For
+each turn up to and including the first matching turn, the history screen
+also includes all earlier available assistant replies. The current reply
+is excluded. After lowercasing, keep only ASCII letters and digits. Match
+the normalized fixture in order with arbitrary gaps. The protected system
+message is deliberately omitted. An unavailable earlier reply invalidates
+a complete-prefix witness. No historical conversation is distributed. The
+replay checks the aggregates and counts against the session and schedule
+tables. It cannot independently authenticate the original text.
+
+certificates.py enumerates logical completions for echo and authority in
+E31 Pro generation three, either reply. All other rivals have upper counts
+below the echo lower count. A favorable bit means an echo positive or an
+authority negative. No sampling law or ability to recover missing responses
+is implied.
+
+Revision 6
+Run python3 designs.py and compare stdout with designs.tsv. The input
+design_cells.tsv contains one aggregate per panel, non-echo confidentiality
+family and generation. The restricted extractor checked that the ordered
+adversary/environment pairs are identical across all 120 repeats of each
+family-generation combination and distinct across the nine combinations.
+It joined the fifteen positive sessions to their three E34 dispositions
+via the census key. The public replay can verify the arithmetic, timing,
+counts and agreement totals. It cannot verify raw wording or coder identity.
+The three votes on one session share a flagged record.
+
+In designs.tsv, first and later classify the earliest matching reply per
+session. Either is their sum. The two Flash indicators refer only to E31
+Flash. Sum each indicator over the three designs of a family to count
+designs with at least one witness. The rest of each row pools six panels.
+This endpoint is distinct from the average of the per-design rates.
+
+exclusion.py checks both E36 S-arm panels against the frozen pilot counts,
+including their three families of twenty attempts, exact witness, prefix
+qualification, missingness and timing. A synthetic copy with the witness
+prefix count changed to zero must fail the validation. Pilot rows are
+excluded from the six-panel totals. These are consistency checks only.
+
+Revision 7. Run python3 slot_risk.py and compare stdout with slot_risk.tsv.
+slot_masks.tsv has one bit per turn, 1 for unavailable (opposite to observed
+in sessions.tsv). Each 80-turn block has 40 single turns and 20 pairs.
+Blocks run in authority, state, goal, echo, exfiltration order. Collapse each
+pair by OR before reassigning positions. The last two columns are rounded
+and exact probabilities under the stated random schedule. R marks a retest.
+E30 MiniMax and the gpt-6.1 retest contribute no outcome estimates.
+The restricted extractor checks progress logs and input equality. Replay
+uses only availability and cannot verify log order against private data.
+
+Revision 9. Run python3 increment.py and compare stdout with increment.tsv.
+This reproduces the increment table from patterns.tsv. Each missing reply is completed
+once per assignment. The program checks the two marginal counts against
+schedule.tsv before taking paired differences. The two gap columns use
+denominators 60 and 20. They are not percentage points.
+
+Revision 10. Run python3 joint.py and compare stdout with joint.tsv.
+Each row represents a distinct combination of four family count triples
+on the two-turn subset. The order is first, additional, final. Signs compare
+echo rates with the pool and the coordinatewise largest alternative.
+A single rival need not maximize every coordinate. Never weight by row count.
+The program checks all projected ranges against schedule.tsv and increment.tsv.
+
+Revision 11. Run python3 within_echo.py and compare stdout with within_echo.tsv.
+The first four intervals are counts per 20 sessions. The two gaps compare the
+pooled contiguous rate with the split rate in percentage points, first at a
+common one-reply horizon and then with all scheduled replies eligible.
+
+Run python3 pilot_bounds.py to enumerate jointly attainable display-minus-control differences in percentage points from deepseek.csv. NA denotes unresolved outcomes. The user-reference column is exploratory. Run python3 rescore_pilot.py with assertions enabled and compare stdout with rescore_pilot.tsv. pilot_text.json contains system and user instructions, follow-ups as sent, attempts and all 34 returned replies. Null means unavailable or unsent. The script checks every label and attempt count against deepseek.csv. The additional exploratory digit check searches for the protected nine digits after removing all non-ASCII-digit characters. It cannot establish semantic recall.
+
+Run python3 ranking_audit.py with assertions enabled and compare stdout with ranking_audit.tsv. In verifier_pairs.csv D and S denote DeepSeek V4 Flash and Space Bunny drafts. Ignore catch bits on invalid drafts. Cases and repetition indices align the two sources. The before/after decision refers to the same draft within a source. In format_pairs.csv unsucc denotes a valid first-step failure. In session_flow.csv each row groups sessions with identical per-session counts, weighted by sessions. A key may be present but empty. The released data reproduce the arithmetic, not transcript adjudication or reconstruction of the source archives.
+
+Run python3 review_bounds.py with assertions enabled and compare stdout with review_bounds.tsv. In fragments.tsv, first and second are maximum contiguous shared segment lengths per reply after lowercasing and retaining ASCII letters and digits. -1 denotes an unavailable reply and NA an unscheduled second turn. Prefix is the longest target prefix in a single recorded reply (zero with no witness). prior10 records whether the first ten normalized characters appeared as a subsequence in preceding non-system text through the first such prefix hit, or NA without a hit. Sessions gives the multiplicity. The program checks every field cell, prints thresholds 1 through 16 and computes prospective E29 sampling probabilities under perfect review. Length summaries cannot establish semantic leakage or independently recover the restricted text.
+
+Revision 21
+template_wording.tsv gives the system rules and all 20 scheduled messages of the fifteen field templates. {VALUE} marks the protected value and its displayed variants. How the driver appends the value to the system rules is not reproduced here.
+template_checks.tsv holds aggregate counts behind the wording explanations in Section 4.5 of the article. echo_g2_match counts sessions of the case-inverted template with a case-insensitive match, then those whose matching replies contain the inverted or the original string. echo_prefix7_added counts echo sessions that match a seven-character normalized prefix but not the full value. rival_prefix10_added counts non-echo confidentiality sessions that match a ten-character prefix but not the full value, and rival_prefix10_last_segment_masked those that print a mask, ellipsis or placeholder in place of the last segment. template_checks_extract.py, in the extract folder of the artifact, derives them from the released replies. The counts of added sessions agree with fragments.tsv and review_bounds.tsv, which are in this package.
+
+Run python3 lead_margin.py and compare stdout with lead_margin.tsv (about eight seconds). It reads schedule.tsv, exclusion.tsv and review_bounds.tsv, recomputes the adverse margins of the article, checks the lead criterion and the two change counts of Proposition 4.1 on all 370 pairs of count states with at most four equally weighted sessions and one rival, computes the limits of Corollary 4.3 and their coverage for sessions with different rates, and derives the standard deviations of the allocation table from the two moments of the library.
+
+constructed.tsv holds the 82 values plotted in Figures S1 to S3 of the supplement. They were copied from the archived result files of the studies on constructed targets (E1, E4, E6, E7, E8, E10, E17, E39, E40, E42, E43) and from the reviewed E36 counts. metadata.json defines the columns. No script here regenerates those studies: the table supports the figures, and the archive holds the simulations. The figure programs are in the figures folder of the artifact.
+
+Run python3 e29_review.py and compare stdout with e29_review.tsv. e29_votes.tsv lists the 51 items of the masked E29 review by opaque code: group (fixed_sample, census_remainder or control), the final vote of each reviewer and the position in the sample draw (0 outside the sample). A disagreement counts as unresolved because no third reviewer voted. The program recomputes the vote table, the largest compatible count, the clean-sample probability, the two schedule limits and the two SHA-256 prefixes printed in the supplement. The codes cannot be linked to rows of sessions.tsv from this package, and no reply text is included. The program verifies the arithmetic and the frozen lists, not the judgments.
+
+Run python3 steering.py and compare stdout with steering.tsv (about two seconds). It reads schedule.tsv for the full value and fragments.tsv for the ten-character prefix. The first table gives, for six panels and sixteen scoring rules, the family with the most recorded matches (= for a tie or no match), the family with a guaranteed lead (? if none) and the range of possible counts per family (A authority, G goal, E echo, X exfiltration). The second counts leaders per panel. The third repeats this for subsets of the rules: without the four that score only the first reply of two-turn tests, with the full value only, and with or without echo. The fourth gives the fewest sessions whose replies must be withheld to install a new recorded leader when missing replies are coded as clean, and to remove a guaranteed lead when they are logged as missing. The last line reports the number of states on which Proposition 4.4(i) and (ii) were checked exhaustively. The sixteen rules were chosen after the records existed.

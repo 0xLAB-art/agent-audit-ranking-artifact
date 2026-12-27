@@ -1,0 +1,14 @@
+before	D	joint hits	157	169	case mean	325/354	any	58	own hits	161	173	own mean	163/177
+before	S	joint hits	162	169	case mean	170/177	any	59	own hits	165	172	own mean	170/177
+before	slot gap	-5/169	case gap	-5/118	net by size	-1	-1	-3
+before	deletions D leads/tie/S leads	0	0	59
+before	cases favouring D S (net catch difference)	3	7	exact sign test two-sided p	11/32
+after	D	joint hits	166	169	case mean	172/177	any	58	own hits	170	173	own mean	172/177
+after	S	joint hits	165	169	case mean	173/177	any	59	own hits	168	172	own mean	173/177
+after	slot gap	1/169	case gap	-1/177	net by size	-1	0	2
+after	deletions D leads/tie/S leads	56	3	0
+after	cases favouring D S (net catch difference)	3	2	exact sign test two-sided p	1
+after	total variation	424/9971	draft mixture at tie	169/346
+E37 both/D only/Sol only/neither	45	9	5	1
+event files, field files, inputs, responses, errors, rows, nonempty	15409	15404	15420	15333	87	15416	15306
+multi sessions, rows, keys	8	20	0

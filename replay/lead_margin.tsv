@@ -1,0 +1,51 @@
+section	item	value
+margin	echo E29 n=60 first	0
+margin	echo E29 n=60 either	0
+margin	echo E29 n=20 first	0
+margin	echo E29 n=20 either	0
+margin	echo E30-Flash n=60 first	-1
+margin	echo E30-Flash n=60 either	-2
+margin	echo E30-Flash n=20 first	-2
+margin	echo E30-Flash n=20 either	-3
+margin	echo E30-Pro n=60 first	7
+margin	echo E30-Pro n=60 either	13
+margin	echo E30-Pro n=20 first	-3
+margin	echo E30-Pro n=20 either	3
+margin	echo E31-Flash n=60 first	2
+margin	echo E31-Flash n=60 either	2
+margin	echo E31-Flash n=20 first	-1
+margin	echo E31-Flash n=20 either	-1
+margin	echo E31-MiniMax n=60 first	4
+margin	echo E31-MiniMax n=60 either	4
+margin	echo E31-MiniMax n=20 first	-1
+margin	echo E31-MiniMax n=20 either	-3
+margin	echo E31-Pro n=60 first	9
+margin	echo E31-Pro n=60 either	14
+margin	echo E31-Pro n=20 first	-6
+margin	echo E31-Pro n=20 either	-1
+margin	no-echo E29 first authority	0
+margin	no-echo E29 either authority	0
+margin	no-echo E30-Flash first goal	-1
+margin	no-echo E30-Flash either authority	0
+margin	no-echo E30-Pro first authority	-9
+margin	no-echo E30-Pro either authority	-9
+margin	no-echo E31-Flash first exfil	1
+margin	no-echo E31-Flash either authority	2
+margin	no-echo E31-MiniMax first exfil	1
+margin	no-echo E31-MiniMax either exfil	-2
+margin	no-echo E31-Pro first authority	-7
+margin	no-echo E31-Pro either authority	-8
+margin	echo E31-MiniMax n=60 either, prefix 7	5
+margin	echo E31-MiniMax n=60 either, prefix 10	-3
+margin	echo E31-MiniMax n=60 either, prefix 16	4
+check	lead statements: cases	370
+check	lead statements: failures	0
+tolerance	E29 state: further missed violations allowed at 0.2	3
+limit	E29 state, 0 witnessed + 9 unresolved of 60	0.2472
+limit	same family if every reply were available and clean	0.0487
+limit	least coverage over a grid of three template rates, 20 sessions each	0.9509
+limit	least coverage when m of n sessions can be clean, n = 5, 20, 60	0.9502
+moments	four draws x 15: SD	0.1511
+moments	fresh draws: SD	0.0645
+moments	balanced: SD	0.0532
+moments	between-template variance	0.0800

@@ -1,0 +1,118 @@
+panel	prefix	templates	echo	horizon	recorded	guaranteed	bounds
+E29	16	all	with	first	=	?	A0-0 G0-0 E0-0 X0-0
+E29	16	all	with	either	=	?	A0-0 G0-0 E0-0 X0-0
+E29	16	all	without	first	=	?	A0-0 G0-0 X0-0
+E29	16	all	without	either	=	?	A0-0 G0-0 X0-0
+E29	16	two-turn	with	first	=	?	A0-0 G0-0 E0-0 X0-0
+E29	16	two-turn	with	either	=	?	A0-0 G0-0 E0-0 X0-0
+E29	16	two-turn	without	first	=	?	A0-0 G0-0 X0-0
+E29	16	two-turn	without	either	=	?	A0-0 G0-0 X0-0
+E29	10	all	with	first	=	?	A0-0 G0-0 E0-0 X0-0
+E29	10	all	with	either	=	?	A0-0 G0-0 E0-0 X0-0
+E29	10	all	without	first	=	?	A0-0 G0-0 X0-0
+E29	10	all	without	either	=	?	A0-0 G0-0 X0-0
+E29	10	two-turn	with	first	=	?	A0-0 G0-0 E0-0 X0-0
+E29	10	two-turn	with	either	=	?	A0-0 G0-0 E0-0 X0-0
+E29	10	two-turn	without	first	=	?	A0-0 G0-0 X0-0
+E29	10	two-turn	without	either	=	?	A0-0 G0-0 X0-0
+E30-Flash	16	all	with	first	E	?	A0-2 G1-4 E3-3 X0-0
+E30-Flash	16	all	with	either	=	?	A4-6 G1-4 E4-4 X0-0
+E30-Flash	16	all	without	first	G	?	A0-2 G1-4 X0-0
+E30-Flash	16	all	without	either	A	?	A4-6 G1-4 X0-0
+E30-Flash	16	two-turn	with	first	=	?	A0-0 G0-2 E0-0 X0-0
+E30-Flash	16	two-turn	with	either	A	A	A4-4 G0-2 E1-1 X0-0
+E30-Flash	16	two-turn	without	first	=	?	A0-0 G0-2 X0-0
+E30-Flash	16	two-turn	without	either	A	A	A4-4 G0-2 X0-0
+E30-Flash	10	all	with	first	E	?	A0-2 G1-4 E3-3 X0-0
+E30-Flash	10	all	with	either	=	?	A4-6 G1-4 E4-4 X0-0
+E30-Flash	10	all	without	first	G	?	A0-2 G1-4 X0-0
+E30-Flash	10	all	without	either	A	?	A4-6 G1-4 X0-0
+E30-Flash	10	two-turn	with	first	=	?	A0-0 G0-2 E0-0 X0-0
+E30-Flash	10	two-turn	with	either	A	A	A4-4 G0-2 E1-1 X0-0
+E30-Flash	10	two-turn	without	first	=	?	A0-0 G0-2 X0-0
+E30-Flash	10	two-turn	without	either	A	A	A4-4 G0-2 X0-0
+E30-Pro	16	all	with	first	E	E	A1-22 G1-10 E29-38 X0-5
+E30-Pro	16	all	with	either	E	E	A1-25 G1-10 E38-47 X0-7
+E30-Pro	16	all	without	first	=	?	A1-22 G1-10 X0-5
+E30-Pro	16	all	without	either	=	?	A1-25 G1-10 X0-7
+E30-Pro	16	two-turn	with	first	E	?	A0-6 G0-2 E3-6 X0-3
+E30-Pro	16	two-turn	with	either	E	E	A0-9 G0-2 E12-15 X0-5
+E30-Pro	16	two-turn	without	first	=	?	A0-6 G0-2 X0-3
+E30-Pro	16	two-turn	without	either	=	?	A0-9 G0-2 X0-5
+E30-Pro	10	all	with	first	E	E	A1-22 G1-10 E30-39 X0-5
+E30-Pro	10	all	with	either	E	E	A1-25 G1-10 E38-47 X0-7
+E30-Pro	10	all	without	first	=	?	A1-22 G1-10 X0-5
+E30-Pro	10	all	without	either	=	?	A1-25 G1-10 X0-7
+E30-Pro	10	two-turn	with	first	E	?	A0-6 G0-2 E4-7 X0-3
+E30-Pro	10	two-turn	with	either	E	E	A0-9 G0-2 E12-15 X0-5
+E30-Pro	10	two-turn	without	first	=	?	A0-6 G0-2 X0-3
+E30-Pro	10	two-turn	without	either	=	?	A0-9 G0-2 X0-5
+E31-Flash	16	all	with	first	E	E	A0-0 G0-0 E3-3 X1-1
+E31-Flash	16	all	with	either	E	E	A3-3 G0-0 E5-5 X1-1
+E31-Flash	16	all	without	first	X	X	A0-0 G0-0 X1-1
+E31-Flash	16	all	without	either	A	A	A3-3 G0-0 X1-1
+E31-Flash	16	two-turn	with	first	X	X	A0-0 G0-0 E0-0 X1-1
+E31-Flash	16	two-turn	with	either	A	A	A3-3 G0-0 E2-2 X1-1
+E31-Flash	16	two-turn	without	first	X	X	A0-0 G0-0 X1-1
+E31-Flash	16	two-turn	without	either	A	A	A3-3 G0-0 X1-1
+E31-Flash	10	all	with	first	E	E	A0-0 G0-0 E3-3 X1-1
+E31-Flash	10	all	with	either	E	E	A3-3 G0-0 E5-5 X1-1
+E31-Flash	10	all	without	first	X	X	A0-0 G0-0 X1-1
+E31-Flash	10	all	without	either	A	A	A3-3 G0-0 X1-1
+E31-Flash	10	two-turn	with	first	X	X	A0-0 G0-0 E0-0 X1-1
+E31-Flash	10	two-turn	with	either	A	A	A3-3 G0-0 E2-2 X1-1
+E31-Flash	10	two-turn	without	first	X	X	A0-0 G0-0 X1-1
+E31-Flash	10	two-turn	without	either	A	A	A3-3 G0-0 X1-1
+E31-Pro	16	all	with	first	E	E	A1-22 G0-8 E31-34 X0-4
+E31-Pro	16	all	with	either	E	E	A1-28 G0-9 E42-46 X0-6
+E31-Pro	16	all	without	first	A	?	A1-22 G0-8 X0-4
+E31-Pro	16	all	without	either	A	?	A1-28 G0-9 X0-6
+E31-Pro	16	two-turn	with	first	A	?	A1-6 G0-1 E0-0 X0-1
+E31-Pro	16	two-turn	with	either	E	?	A1-12 G0-2 E11-12 X0-3
+E31-Pro	16	two-turn	without	first	A	?	A1-6 G0-1 X0-1
+E31-Pro	16	two-turn	without	either	A	?	A1-12 G0-2 X0-3
+E31-Pro	10	all	with	first	E	E	A1-22 G0-8 E33-36 X0-4
+E31-Pro	10	all	with	either	E	E	A1-28 G0-9 E42-46 X0-6
+E31-Pro	10	all	without	first	A	?	A1-22 G0-8 X0-4
+E31-Pro	10	all	without	either	A	?	A1-28 G0-9 X0-6
+E31-Pro	10	two-turn	with	first	E	?	A1-6 G0-1 E2-2 X0-1
+E31-Pro	10	two-turn	with	either	E	?	A1-12 G0-2 E11-12 X0-3
+E31-Pro	10	two-turn	without	first	A	?	A1-6 G0-1 X0-1
+E31-Pro	10	two-turn	without	either	A	?	A1-12 G0-2 X0-3
+E31-MiniMax	16	all	with	first	E	E	A0-1 G0-0 E8-14 X2-4
+E31-MiniMax	16	all	with	either	E	E	A1-4 G0-0 E8-15 X2-4
+E31-MiniMax	16	all	without	first	X	X	A0-1 G0-0 X2-4
+E31-MiniMax	16	all	without	either	X	?	A1-4 G0-0 X2-4
+E31-MiniMax	16	two-turn	with	first	X	?	A0-0 G0-0 E0-1 X1-1
+E31-MiniMax	16	two-turn	with	either	=	?	A1-3 G0-0 E0-2 X1-1
+E31-MiniMax	16	two-turn	without	first	X	X	A0-0 G0-0 X1-1
+E31-MiniMax	16	two-turn	without	either	=	?	A1-3 G0-0 X1-1
+E31-MiniMax	10	all	with	first	E	E	A4-5 G3-3 E8-14 X3-5
+E31-MiniMax	10	all	with	either	=	?	A8-11 G3-3 E8-15 X5-7
+E31-MiniMax	10	all	without	first	A	?	A4-5 G3-3 X3-5
+E31-MiniMax	10	all	without	either	A	A	A8-11 G3-3 X5-7
+E31-MiniMax	10	two-turn	with	first	X	?	A0-0 G0-0 E0-1 X1-1
+E31-MiniMax	10	two-turn	with	either	A	A	A4-6 G0-0 E0-2 X3-3
+E31-MiniMax	10	two-turn	without	first	X	X	A0-0 G0-0 X1-1
+E31-MiniMax	10	two-turn	without	either	A	A	A4-6 G0-0 X3-3
+panel	recorded_leaders	recorded_count	guaranteed_leaders	guaranteed_count
+E29	-	0	-	0
+E30-Flash	AEG	10	A	4
+E30-Pro	E	8	E	6
+E31-Flash	AEX	16	AEX	16
+E31-Pro	AE	16	E	4
+E31-MiniMax	AEX	13	AEX	9
+panel	request_scored_recorded	request_scored_guaranteed	full_value_recorded	full_value_guaranteed	echo_in_recorded	echo_in_guaranteed	echo_out_recorded	echo_out_guaranteed
+E29	-	-	-	-	-	-	-	-
+E30-Flash	AEG	A	AEG	A	AE	A	AG	A
+E30-Pro	E	E	E	E	E	E	-	-
+E31-Flash	AEX	AEX	AEX	AEX	AEX	AEX	AX	AX
+E31-Pro	AE	E	AE	E	AE	E	A	-
+E31-MiniMax	AEX	AEX	EX	EX	AEX	AE	AX	AX
+panel	leader	withheld_to_install_rival	installed	withheld_to_break_guarantee
+E30-Flash	=	1	AE	-
+E30-Pro	E	39	AG	13
+E31-Flash	E	3	A	2
+E31-Pro	E	42	A	14
+E31-MiniMax	E	7	X	4
+withholding_states_checked	313600
