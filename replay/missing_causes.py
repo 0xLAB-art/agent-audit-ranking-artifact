@@ -6,7 +6,7 @@ from pathlib import Path
 rows = list(csv.DictReader((Path(__file__).parent / 'unavailable_turns.tsv').open(), delimiter='\t'))
 order = ['E2 gpt-5.6', 'E2 gpt-5.6 R', 'E2 gpt-6.1', 'E2 gpt-6.1 R', 'E29', 'E30 V4-Flash',
          'E30 V4-Pro', 'E30 MiniMax', 'E31 V4-Flash', 'E31 V4-Pro', 'E31 MiniMax']
-causes = ['empty', 'quota', 'unreadable', 'timeout', 'no_channel', 'bad_key']
+causes = ['empty', 'http_403', 'unreadable', 'timeout', 'http_500', 'http_401']
 by_cause, by_repeat, by_family = Counter(), Counter(), Counter()
 for r in rows:
     n = int(r['count'])

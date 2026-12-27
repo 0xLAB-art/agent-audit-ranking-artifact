@@ -150,7 +150,7 @@ groups the 979 unavailable turns of eleven panels by family, template
 (generation), reply number, logged cause and outcome of the same input in a
 later panel (repeat: match, no_match, unavailable, or - if there is no such
 panel). R marks a retest. Causes: empty = successful request without text,
-quota = HTTP 403, unreadable = response the client could not parse, timeout,
-no_channel = HTTP 500, bad_key = HTTP 401. A cause does not reveal the missing
+unreadable = response the client could not parse, timeout, and http_401,
+http_403, http_500 = error status returned by the provider. A cause does not reveal the missing
 content, and a later reply does not replace a missing one. The run logs hold
 provider request identifiers and stay restricted.

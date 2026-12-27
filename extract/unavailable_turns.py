@@ -28,8 +28,8 @@ PANELS = [
     ('E31 V4-Flash', 'E31_DeepSeek-V4-Flash_p20_s2718', 'e31_DeepSeek-V4-Flash.log', None),
     ('E31 V4-Pro', 'E31_DeepSeek-V4-Pro_p20_s2718', 'e31_DeepSeek-V4-Pro.log', None),
     ('E31 MiniMax', 'E31_MiniMax-M3_1-Flash_p20_s2718', 'e31_MiniMax-M3.1-Flash.log', None)]
-CAUSE = {'EMPTY': 'empty', 'HTTP 403': 'quota', 'TypeError': 'unreadable',
-         'TimeoutError': 'timeout', 'HTTP 500': 'no_channel', 'HTTP 401': 'bad_key'}
+CAUSE = {'EMPTY': 'empty', 'HTTP 403': 'http_403', 'TypeError': 'unreadable',
+         'TimeoutError': 'timeout', 'HTTP 500': 'http_500', 'HTTP 401': 'http_401'}
 
 
 def load(stem):

@@ -1,4 +1,4 @@
-panel	empty	quota	unreadable	timeout	no_channel	bad_key	total
+panel	empty	http_403	unreadable	timeout	http_500	http_401	total
 E2 gpt-5.6	117	0	0	0	0	0	117
 E2 gpt-5.6 R	108	0	0	2	0	0	110
 E2 gpt-6.1	62	0	0	4	0	0	66
