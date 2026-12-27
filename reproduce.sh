@@ -6,6 +6,7 @@ sha256sum -c --quiet MANIFEST.sha256 && echo "OK    file manifest" || { echo "FA
 python3 extract/field_cells.py > "$T/cells"; check "$T/cells" replay/field_cells.tsv "field counts from transcripts"
 python3 -I extract/template_checks_extract.py experiments/harness/demo > "$T/tpl"; check "$T/tpl" replay/template_checks.tsv "wording counts from transcripts"
 python3 extract/fragments.py > "$T/frag"; python3 extract/compare_fragments.py "$T/frag" replay/fragments.tsv && echo "OK    partial copies from transcripts" || { echo "FAIL  partial copies"; touch "$T/failed"; }
+python3 extract/unavailable_turns.py > "$T/unav"; check "$T/unav" replay/unavailable_turns.tsv "unavailable turns from transcripts"
 cd replay
 for p in *.py; do b=${p%.py}; case $b in score|read_blocks) continue;; esac
   ( if [ -f "$b.tsv" ]; then python3 "$p" > "$T/$b"; check "$T/$b" "$b.tsv" "replay $b"

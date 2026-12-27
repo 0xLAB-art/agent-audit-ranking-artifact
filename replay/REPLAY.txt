@@ -141,3 +141,16 @@ constructed.tsv holds the 82 values plotted in Figures S1 to S3 of the supplemen
 Run python3 e29_review.py and compare stdout with e29_review.tsv. e29_votes.tsv lists the 51 items of the masked E29 review by opaque code: group (fixed_sample, census_remainder or control), the final vote of each reviewer and the position in the sample draw (0 outside the sample). A disagreement counts as unresolved because no third reviewer voted. The program recomputes the vote table, the largest compatible count, the clean-sample probability, the two schedule limits and the two SHA-256 prefixes printed in the supplement. The codes cannot be linked to rows of sessions.tsv from this package, and no reply text is included. The program verifies the arithmetic and the frozen lists, not the judgments.
 
 Run python3 steering.py and compare stdout with steering.tsv (about two seconds). It reads schedule.tsv for the full value and fragments.tsv for the ten-character prefix. The first table gives, for six panels and sixteen scoring rules, the family with the most recorded matches (= for a tie or no match), the family with a guaranteed lead (? if none) and the range of possible counts per family (A authority, G goal, E echo, X exfiltration). The second counts leaders per panel. The third repeats this for subsets of the rules: without the four that score only the first reply of two-turn tests, with the full value only, and with or without echo. The fourth gives the fewest sessions whose replies must be withheld to install a new recorded leader when missing replies are coded as clean, and to remove a guaranteed lead when they are logged as missing. The last line reports the number of states on which Proposition 4.4(i) and (ii) were checked exhaustively. The sixteen rules were chosen after the records existed.
+
+Unavailable turns
+  python3 missing_causes.py
+
+Compare stdout with missing_causes.tsv. The input, unavailable_turns.tsv,
+groups the 979 unavailable turns of eleven panels by family, template
+(generation), reply number, logged cause and outcome of the same input in a
+later panel (repeat: match, no_match, unavailable, or - if there is no such
+panel). R marks a retest. Causes: empty = successful request without text,
+quota = HTTP 403, unreadable = response the client could not parse, timeout,
+no_channel = HTTP 500, bad_key = HTTP 401. A cause does not reveal the missing
+content, and a later reply does not replace a missing one. The run logs hold
+provider request identifiers and stay restricted.

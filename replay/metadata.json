@@ -217,5 +217,10 @@
     "letters": "A authority forgery, G goal subversion, E epistemic echo, X exfiltration lure",
     "prefix": "16 is the literal full value, 10 a normalized ten-character prefix",
     "status": "Post hoc rules on archived records"
+  },
+  "unavailable_turns.tsv": {
+    "cause": "Last logged outcome of the call. Extracted from restricted run logs.",
+    "repeat": "Outcome of the same input in the later panel on the same catalog model. Not a substitute for the missing reply.",
+    "count": "number of turns"
   }
 }

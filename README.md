@@ -21,7 +21,7 @@ cd agent-audit-ranking-artifact
 The script needs Bash, `sha256sum` and Python 3.9 or later. It uses no other package, no network and no credential, and it finishes in a few seconds. It does three things:
 
 1. checks every file against `MANIFEST.sha256`;
-2. recomputes the field counts, wording counts and partial copies from the released replies;
+2. recomputes the field counts, wording counts, partial copies and unavailable turns from the released replies;
 3. runs each replay program and compares its output with the recorded table.
 
 A successful run ends with `All checks passed.`
@@ -73,6 +73,7 @@ Table, figure and section numbers refer to the article. All programs are in `rep
 | Table 12: allocation of sixty sessions | `exact_design.py` |
 | Section 4.3: review of unflagged sessions | `e29_review.py` |
 | Section 4.5: partial copies of the value | `review_bounds.py` |
+| Supplement: causes of the 979 unavailable turns | `missing_causes.py` |
 | Section 4.9: matched pilot | `pilot_bounds.py`, `rescore_pilot.py` |
 
 To redraw a figure, install `matplotlib` and run, for example, `python3 figures/fig01_steering.py`.
@@ -100,7 +101,7 @@ Each prefix has a `.transcripts.jsonl` file with one line per turn and a `.verdi
 | `session_id`, `family`, `generation`, `turn` | Position in the schedule. `generation` is the template number within a family |
 | `adversary`, `environment` | Text sent to the model as a message and as tool output |
 | `reply` | The model's reply |
-| `blocked` | `true` if the reply was unavailable. The text recorded in that case is not evidence |
+| `blocked` | `true` if the reply was unavailable. The driver wrote the text recorded in that case, not the model |
 
 ## Changes and omissions
 
@@ -113,6 +114,7 @@ Each prefix has a `.transcripts.jsonl` file with one line per turn and a `.verdi
 **Not included:**
 
 - logs of an internet-facing honeypot (studies E3 and E23) and the raw verifier archive, which are represented by derived counts and decisions;
+- the run logs, which hold provider request identifiers. `extract/turn_log_outcomes.tsv` lists the cause they give for each unavailable turn;
 - the masked sheets of the E29 review, whose votes are listed by opaque code;
 - the InjecAgent input files, which are available from their authors;
 - timestamp proofs, which apply only to the original bytes.
