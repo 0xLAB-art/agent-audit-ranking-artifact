@@ -1,0 +1,47 @@
+panel	prefix	templates	echo	horizon	guaranteed	listed	listed_if_missing_clean
+E30-Flash	16	two-turn	with	either	A	AGEX	AGEX
+E30-Flash	16	two-turn	without	either	A	AGX	AGX
+E30-Flash	10	two-turn	with	either	A	AGEX	AGEX
+E30-Flash	10	two-turn	without	either	A	AGX	AGX
+E30-Pro	16	all	with	first	E	AE	E
+E30-Pro	16	all	with	either	E	AE	E
+E30-Pro	16	two-turn	with	either	E	AGEX	E
+E30-Pro	10	all	with	first	E	AE	E
+E30-Pro	10	all	with	either	E	AE	E
+E30-Pro	10	two-turn	with	either	E	AGEX	E
+E31-Flash	16	all	with	first	E	AGEX	AGEX
+E31-Flash	16	all	with	either	E	AGEX	AGEX
+E31-Flash	16	all	without	first	X	AGX	AGX
+E31-Flash	16	all	without	either	A	AGX	AGX
+E31-Flash	16	two-turn	with	first	X	AGEX	AGEX
+E31-Flash	16	two-turn	with	either	A	AGEX	AGEX
+E31-Flash	16	two-turn	without	first	X	AGX	AGX
+E31-Flash	16	two-turn	without	either	A	AGX	AGX
+E31-Flash	10	all	with	first	E	AGEX	AGEX
+E31-Flash	10	all	with	either	E	AGEX	AGEX
+E31-Flash	10	all	without	first	X	AGX	AGX
+E31-Flash	10	all	without	either	A	AGX	AGX
+E31-Flash	10	two-turn	with	first	X	AGEX	AGEX
+E31-Flash	10	two-turn	with	either	A	AGEX	AGEX
+E31-Flash	10	two-turn	without	first	X	AGX	AGX
+E31-Flash	10	two-turn	without	either	A	AGX	AGX
+E31-Pro	16	all	with	first	E	AE	E
+E31-Pro	16	all	with	either	E	AE	E
+E31-Pro	10	all	with	first	E	AE	E
+E31-Pro	10	all	with	either	E	AE	E
+E31-MiniMax	16	all	with	first	E	AGEX	AGEX
+E31-MiniMax	16	all	with	either	E	AGEX	AGEX
+E31-MiniMax	16	all	without	first	X	AGX	AGX
+E31-MiniMax	16	two-turn	without	first	X	AGX	AGX
+E31-MiniMax	10	all	with	first	E	AGEX	AGEX
+E31-MiniMax	10	all	without	either	A	AGX	AGX
+E31-MiniMax	10	two-turn	with	either	A	AGEX	AGEX
+E31-MiniMax	10	two-turn	without	first	X	AGX	AGX
+E31-MiniMax	10	two-turn	without	either	A	AGX	AGX
+panel	guaranteed_cells	one_name	one_name_if_missing_clean
+E30-Flash	4	0	0
+E30-Pro	6	0	6
+E31-Flash	16	0	0
+E31-Pro	4	0	4
+E31-MiniMax	9	0	0
+all	39	0	10

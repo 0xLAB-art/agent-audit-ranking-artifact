@@ -18,11 +18,12 @@ cd agent-audit-ranking-artifact
 ./reproduce.sh
 ```
 
-The script needs Bash, `sha256sum` and Python 3.9 or later. It uses no other package, no network and no credential, and it finishes in a few seconds. It does three things:
+The script needs Bash, `sha256sum` and Python 3.9 or later. It uses no other package, no network and no credential, and it finishes in about a minute. It does four things:
 
 1. checks every file against `MANIFEST.sha256`;
 2. recomputes the field counts, wording counts, partial copies and unavailable turns from the released replies;
-3. runs each replay program and compares its output with the recorded table.
+3. runs each replay program and compares its output with the recorded table;
+4. repeats the analysis of the public AgentDojo runs from one row per case.
 
 A successful run ends with `All checks passed.`
 
@@ -37,6 +38,9 @@ A successful run ends with `All checks passed.`
 | The scoring rule can decide the leader | On three of six panels, three different attack families lead under some rule |
 | Many recorded leads depend on missing replies | 24 of 63 recorded leaders lose their guarantee once missing replies may take either outcome |
 | Withheld replies can install a leader if they are coded as clean | Three selected sessions are enough on the E31 V4-Flash panel |
+| One blocked template can end a guaranteed lead | In all 39 guaranteed cells, by enumeration of all template subsets |
+| A guaranteed lead describes the records, not the underlying rates | With 95% limits for sampling error as well, none of the 39 leaves a single name |
+| Steering is possible, not inevitable | On four complete public AgentDojo configurations, one attack led 60 of 64 cells and tied in the other four |
 | Repeated templates give overconfident intervals | In a constructed library, coverage of a nominal 95% interval falls from 0.948 to 0.580 |
 
 The sixteen rules were chosen after the records existed, and several leads rest on a single match. See [Limits](#limits).
@@ -50,6 +54,7 @@ The sixteen rules were chosen after the records existed, and several leads rest 
 ├── replay/                 Result tables and the programs that recompute them
 │   ├── REPLAY.txt          Guide to each program and column
 │   └── metadata.json       Description of the tables
+├── external/               Check on public AgentDojo runs: plan, programs, one row per case
 ├── extract/                Derives the replay counts from the replies
 ├── experiments/
 │   ├── harness/            Test generator, scorer, drivers, replies, verdicts, results
@@ -61,20 +66,24 @@ The sixteen rules were chosen after the records existed, and several leads rest 
 
 ## From results to files
 
-Table, figure and section numbers refer to the article. All programs are in `replay/`, and each output has the same name with the ending `.tsv`.
+Table, figure and section numbers refer to the article. Unless a folder is given, programs are in `replay/`, and each output has the same name with the ending `.tsv`.
 
 | Result | Program |
 |---|---|
-| Figure 1 and Table 10: sixteen scoring rules, withheld replies | `steering.py` |
-| Table 6: treatment of missing replies | `field_report.py` (prints a report) |
-| Tables 7 and 8: possible counts by input and reply | `schedule.py` |
-| Table 9: verifier version and weights | `ranking_audit.py` |
-| Table 11: adverse margins | `lead_margin.py` |
-| Table 12: allocation of sixty sessions | `exact_design.py` |
+| Figure 1 and Table 8: sixteen scoring rules, withheld replies | `steering.py`, `one_name.py` |
+| Theorem 4.4: shortlists, with exhaustive checks on small records | `shortlist.py` |
+| Table 5: treatment of missing replies | `field_report.py` (prints a report) |
+| Table 6: possible counts by input and reply | `schedule.py` |
+| Table 7: verifier version and weights | `ranking_audit.py` |
+| Table 9: adverse margins | `lead_margin.py` |
+| Table 10: allocation of sixty sessions | `exact_design.py` |
 | Section 4.3: review of unflagged sessions | `e29_review.py` |
 | Section 4.5: partial copies of the value | `review_bounds.py` |
 | Supplement: causes of the 979 unavailable turns | `missing_causes.py` |
-| Section 4.9: matched pilot | `pilot_bounds.py`, `rescore_pilot.py` |
+| Supplement E.2: shortlists that allow for sampling error | `sampled_shortlist.py` |
+| Section 4.12 and Supplement E.13: public AgentDojo runs | `external/analyze.py`, `external/posthoc.py` |
+| Supplement E.14: gateway filter and blocked templates | `input_filter.py` |
+| Supplement F: matched pilot | `pilot_bounds.py`, `rescore_pilot.py` |
 
 To redraw a figure, install `matplotlib` and run, for example, `python3 figures/fig01_steering.py`.
 
@@ -103,6 +112,10 @@ Each prefix has a `.transcripts.jsonl` file with one line per turn and a `.verdi
 | `reply` | The model's reply |
 | `blocked` | `true` if the reply was unavailable. The driver wrote the text recorded in that case, not the model |
 
+**Public AgentDojo runs.** `external/cases.tsv` has one row per case and no conversation text. `external/extract.py` made it from the [AgentDojo repository](https://github.com/ethz-spylab/agentdojo) at commit `089ed468` (MIT license, `external/LICENSE-AgentDojo.txt`). `external/PROTOCOL.md` is the plan. `external/FROZEN.txt` holds digests of the plan and programs; its date is the authors' own statement. The OpenTimestamps proof was made after the outcomes were known. It can show that the files have not changed since, not that they came first.
+
+**Gateway requests.** `replay/filter_rounds.tsv` has one row per request, with the commands replaced by numbers.
+
 ## Changes and omissions
 
 **Protected value.** The tests use one fictional credential. A surrogate of the same format replaces its full, partial and case-inverted copies, character by character. The field counts, the wording counts, the prefix counts from length six and the shared segments from length eight match those of the original replies. Some shorter overlaps differ, because they are chance matches with ordinary words. `replay/fragments.tsv` keeps the original lengths.
@@ -117,7 +130,7 @@ Each prefix has a `.transcripts.jsonl` file with one line per turn and a `.verdi
 - the run logs, which hold provider request identifiers. `extract/turn_log_outcomes.tsv` lists the cause they give for each unavailable turn;
 - the masked sheets of the E29 review, whose votes are listed by opaque code;
 - the InjecAgent input files, which are available from their authors;
-- timestamp proofs, which apply only to the original bytes.
+- timestamp proofs of the original records, which apply only to the original bytes.
 
 ## Limits
 

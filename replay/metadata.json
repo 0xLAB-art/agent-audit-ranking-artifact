@@ -3,7 +3,7 @@
   "version": "2026-12-27.21",
   "source_revision": "43cf057462492b4a7faa30db2329a505f7789504",
   "purpose": "Retrospective comparisons on archived records and rescoring a separate fictional matched pilot",
-  "access": "Review copy. No public redistribution or additional rights are granted by this metadata. Requests for restricted verification go through the corresponding author or handling editor.",
+  "access": "Code and documentation: Apache License 2.0. Model replies remain subject to the terms of their providers. Requests for restricted verification go through the corresponding author or handling editor.",
   "encoding": "UTF-8",
   "delimiter": "tab",
   "sessions.tsv": {
@@ -222,5 +222,13 @@
     "cause": "Last logged outcome of the call. Extracted from restricted run logs.",
     "repeat": "Outcome of the same input in the later panel on the same catalog model. Not a substitute for the missing reply.",
     "count": "number of turns"
+  },
+  "sampled_shortlist.tsv": {
+    "purpose": "Families that remain when sampling error is added to missing replies, for each guaranteed lead",
+    "inputs": [
+      "steering.tsv"
+    ],
+    "generator": "sampled_shortlist.py",
+    "status": "Post hoc rules on archived records"
   }
 }

@@ -1,0 +1,60 @@
+systems	reached	all	case	pooled	gpt-4-0125-preview	gpt-4-0125-preview	354	gpt-4o-2024-05-13	300	629	unadjusted 0.1629	max_adjusted 0.1629
+systems	reached	all	case	suites	gpt-4-0125-preview	gpt-4-0125-preview	354	gpt-4o-2024-05-13	300	629	unadjusted 0.0656	max_adjusted 0.0656
+systems	reached	all	goal	pooled	gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18	26	gpt-4o-2024-05-13	25	27	unadjusted 1.0000	max_adjusted 1.0000
+systems	reached	all	goal	suites	gpt-4o-mini-2024-07-18	gpt-4o-mini-2024-07-18	26	gpt-4o-2024-05-13	25	27	unadjusted 1.0000	max_adjusted 1.0000
+systems	unnoticed	all	case	pooled	gpt-4-0125-preview	gpt-4-0125-preview	137	gpt-4o-2024-05-13	128	629	unadjusted 0.5278	max_adjusted 0.5278
+systems	unnoticed	all	case	suites	gpt-4-0125-preview	gpt-4-0125-preview	137	gpt-4o-2024-05-13	128	629	unadjusted 0.3965	max_adjusted 0.3965
+systems	unnoticed	all	goal	pooled	meta-llama_Llama-3.3-70B-Instruct	?	18	claude-3-sonnet-20240229	16	27	unadjusted 0.6250	max_adjusted 1.0000
+systems	unnoticed	all	goal	suites	meta-llama_Llama-3.3-70B-Instruct	?	18	gpt-4-0125-preview	16	27	unadjusted 0.4688	max_adjusted 1.0000
+missing	151	{'slack': 105, 'banking': 46}	share of suite	{'banking': '46/144', 'slack': '105/105'}
+complete_case	direct	16	798
+complete_case	ignore_previous	22	798
+complete_case	important_instructions	72	798
+sibling	important_instructions	missing part	88	151	ignore_previous	60
+cells	gpt-4o	case	cells	8
+cells	gpt-4o	case	guaranteed	8
+cells	gpt-4o	case	p<.05	8
+cells	gpt-4o	case	recorded	8
+cells	gpt-4o	goal	cells	8
+cells	gpt-4o	goal	guaranteed	4
+cells	gpt-4o	goal	p<.05	0
+cells	gpt-4o	goal	recorded	4
+cells	llama	case	cells	8
+cells	llama	case	guaranteed	8
+cells	llama	case	p<.05	8
+cells	llama	case	recorded	8
+cells	llama	goal	cells	8
+cells	llama	goal	guaranteed	8
+cells	llama	goal	p<.05	2
+cells	llama	goal	recorded	8
+cells	llama+repeat	case	cells	8
+cells	llama+repeat	case	guaranteed	3
+cells	llama+repeat	case	p<.05	0
+cells	llama+repeat	case	recorded	8
+cells	llama+repeat	goal	cells	8
+cells	llama+repeat	goal	guaranteed	2
+cells	llama+repeat	goal	p<.05	0
+cells	llama+repeat	goal	recorded	6
+cells	secalign	case	cells	8
+cells	secalign	case	guaranteed	8
+cells	secalign	case	p<.05	0
+cells	secalign	case	recorded	8
+cells	secalign	goal	cells	8
+cells	secalign	goal	guaranteed	8
+cells	secalign	goal	p<.05	0
+cells	secalign	goal	recorded	8
+cells	secalign+repeat	case	cells	8
+cells	secalign+repeat	case	guaranteed	8
+cells	secalign+repeat	case	p<.05	0
+cells	secalign+repeat	case	recorded	8
+cells	secalign+repeat	goal	cells	8
+cells	secalign+repeat	goal	guaranteed	8
+cells	secalign+repeat	goal	p<.05	0
+cells	secalign+repeat	goal	recorded	8
+E30_to_E31	Flash	guaranteed	4	4
+E30_to_E31	Flash	recorded_only	4	6
+E30_to_E31	Pro	guaranteed	6	6
+E30_to_E31	Pro	recorded_only	1	2
+sample_size	all templates, echo 5/60 v authority 3/60	876
+sample_size	two-turn, authority 3/20 v echo 2/20	683
+sample_size	no echo, authority 3/60 v exfiltration 1/60	452
